@@ -1,0 +1,62 @@
+# Claude Code — local only, never commit
+.claude/
+
+# Rider / JetBrains
+.idea/
+*.sln.DotSettings.user
+*.user
+
+# Visual Studio
+.vs/
+*.suo
+
+# Build output
+bin/
+obj/
+out/
+publish/
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Secrets / env
+*.env
+*.env.local
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfplan
+*.tfvars
+
+# Bicep
+*.bicep.params.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
